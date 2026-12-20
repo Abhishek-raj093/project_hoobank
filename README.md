@@ -1,7 +1,7 @@
 # 💳 HooBank Landing Page
 
 <p align="center">
-  <img src="src/assets/robot.png" alt="HooBank landing page interface screenshot" />
+  <img src="public/Hero.png" alt="HooBank landing page interface screenshot" />
 </p>
 
 <div align="center">
